@@ -6,7 +6,7 @@ remake again cuz im bored yo
 
 <img align="center" alt="hi" src="https://i.postimg.cc/SsnkppX3/obraz-2026-12-28-202808069.png">
 
-$$\color{#000000}image by floyz <3$$
+$$\color{#000000}image\ by\ floyz\ <3$$
 
 me and floyz btw. heh. canon.
 
