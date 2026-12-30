@@ -2,6 +2,8 @@
 
 ![profile views](https://hits.sh/github.com/votre-debiteur.svg?label=DEBTORS&extraCount=2&color=FFFFFF&labelColor=000000)
 
+<a href="https://www.imood.com/users/itrap_2245"><img src="https://moods.imood.com/display/uname-itrap_2245/fg-FFFFFF/bg-000000/imood.gif" alt="The current mood of itrap_2245 at www.imood.com" border="0"></a>
+
 remake again cuz im bored yo
 
 <img align="center" alt="hi" src="https://i.postimg.cc/SsnkppX3/obraz-2026-12-28-202808069.png">
