@@ -2,7 +2,7 @@
 
 <img align="center" alt="ichance" src="https://i.postimg.cc/05TrVz9r/obraz-2026-12-31-160107384-tint-ed4a9b-50-luminosity.webp">
 
-![profile views](https://hits.sh/github.com/votre-debiteur.svg?label=DEBTORS&extraCount=2&color=D98CB8&labelColor=DADFA0)
+![profile views](https://hits.sh/github.com/votre-debiteur.svg?label=DEBTORS&extraCount=2&color=D98CB8&labelColor=7CD1A9)
 
 <img align="center" alt="ichance" src="https://i.postimg.cc/GmpKzgLT/obraz-2026-12-31-155315099-tint-ed4a9b-50-luminosity.png">
 
