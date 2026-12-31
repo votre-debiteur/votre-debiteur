@@ -1,6 +1,6 @@
 <div align="center">
 
-<img align="center" alt="ichance" src="https://i.postimg.cc/05TrVz9r/obraz-2026-12-31-160107384-tint-ed4a9b-50-luminosity.webp">
+<img align="center" alt="ichance" src="https://i.postimg.cc/0jvtdp2m/obraz-2026-12-31-160107384-tint-ed4a9b-50-luminosity.webp">
 
 <div align="center">
 <details>
@@ -39,4 +39,4 @@ $$\color{#D98CB8}\text{𓏲 ๋࣭  ࣪ ˖ } \color{#F2DF80}\text{ESFP } \color
 
 <a href="https://www.imood.com/users/itrap_2245"><img src="https://moods.imood.com/display/uname-itrap_2245/fg-F2DF80/bg-7CD1A9/imood.gif" alt="The current mood of itrap_2245 at www.imood.com" border="0"></a>
 
-  <img align="center" alt="ichance" src="https://i.postimg.cc/05TrVz9r/obraz-2026-12-31-160107384-tint-ed4a9b-50-luminosity.webp">
+  <img align="center" alt="ichance" src="https://i.postimg.cc/0jvtdp2m/obraz-2026-12-31-160107384-tint-ed4a9b-50-luminosity.webp">
