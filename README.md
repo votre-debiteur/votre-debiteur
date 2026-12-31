@@ -10,11 +10,11 @@
 
 <img align="center" alt="ichance" src="https://i.postimg.cc/GmpKzgLT/obraz-2026-12-31-155315099-tint-ed4a9b-50-luminosity.png">
 
-$$\color{#F2DF80}Consigliere$$ $$\color{#C2DCB8}ou$$ $$\color{#7CD1A9}Medkit$$
+$$\color{#F2DF80}\text{Consigliere } \color{#C2DCB8}\text{ou } \color{#7CD1A9}\text{Medkit}$$
 
-$$\color{#F2DF80}Any$$ $$\color{#7CD1A9}pronouns$$
+$$\color{#F2DF80}\text{Any } \color{#7CD1A9}\text{pronouns}$$
 
-$$\color{#F2DF80}ESFP$$ $$\color{#DADFA0}sp/sx$$ $$\color{#C2DCB8}731$$ $$\color{#AAD9C0}($$ $$\color{#92D5B5}7w6-3w2-1w9$$ $$\color{#7CD1A9})$$
+$$\color{#F2DF80}\text{ESFP } \color{#DADFA0}\text{sp/sx } \color{#C2DCB8}\text{731 } \color{#AAD9C0}(\color{#92D5B5}\text{7w6-3w2-1w9}\color{#7CD1A9})$$
 
 </details>
 </div>
