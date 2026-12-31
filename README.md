@@ -1,18 +1,20 @@
 <div align="center">
 
-![profile views](https://hits.sh/github.com/votre-debiteur.svg?label=DEBTORS&extraCount=2&color=FFFFFF&labelColor=000000)
+<img align="center" alt="ichance" src="https://i.postimg.cc/05TrVz9r/obraz-2026-12-31-160107384-tint-ed4a9b-50-luminosity.webp">
+
+![profile views](https://hits.sh/github.com/votre-debiteur.svg?label=DEBTORS&extraCount=2&color=D98CB8&labelColor=DADFA0)
 
 <a href="https://www.imood.com/users/itrap_2245"><img src="https://moods.imood.com/display/uname-itrap_2245/fg-FFFFFF/bg-000000/imood.gif" alt="The current mood of itrap_2245 at www.imood.com" border="0"></a>
 
-remake again cuz im bored yo
 
-<img align="center" alt="hi" src="https://i.postimg.cc/SsnkppX3/obraz-2026-12-28-202808069.png">
 
-$$\color{#000000}image\ by\ floyz\ <3$$
+<img align="center" alt="ichance" src="https://i.postimg.cc/GmpKzgLT/obraz-2026-12-31-155315099-tint-ed4a9b-50-luminosity.png">
 
-me and floyz btw. heh. canon.
+$$\color{#F2DF80}Consigliere$$ $$\color{#C2DCB8}ou$$ $$\color{#7CD1A9}Medkit$$
 
-ㅤ
+$$\color{#F2DF80}Any$$ $$\color{#7CD1A9}pronouns$$
+
+$$\color{#F2DF80}ESFP$$ $$\color{#DADFA0}sp/sx$$ $$\color{#C2DCB8}731$$ $$\color{#AAD9C0}($$ $$\color{#92D5B5}7w6-3w2-1w9$$ $$\color{#7CD1A9})$$
 
 </details>
 </div>
@@ -25,3 +27,6 @@ me and floyz btw. heh. canon.
 
 </details>
 </div>
+
+<div align="center">
+  <img align="center" alt="ichance" src="https://i.postimg.cc/05TrVz9r/obraz-2026-12-31-160107384-tint-ed4a9b-50-luminosity.webp">
