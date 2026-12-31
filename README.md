@@ -6,9 +6,9 @@
 
 <img align="center" alt="ichance" src="https://i.postimg.cc/GmpKzgLT/obraz-2026-12-31-155315099-tint-ed4a9b-50-luminosity.png">
 
-$$\color{#D98CB8}\text{˚.⋆꒰১ } \color{#F2DF80}\text{Consigliere } \color{#C2DCB8}\text{ou } \color{#7CD1A9}\text{Medkit } \color{#D98CB8}\text{ ໒꒱⋆.˚}$$
+$$\color{#D98CB8}\text{˚.⋆꒰১ } \color{#F2DF80}\text{Consigliere } \color{#C2DCB8}\text{ou } \color{#7CD1A9}\text{Medkit } \color{#D98CB8}\text{໒꒱⋆.˚}$$
 
-$$\color{#D98CB8}\text{‎ . ݁⋆ ۶ } \color{#F2DF80}\text{Any } \color{#7CD1A9}\text{pronouns} \color{#D98CB8}\text{‎ৎ ݁˖ . ݁}$$
+$$\color{#D98CB8}\text{‎ . ݁⋆ ۶ } \color{#F2DF80}\text{Any } \color{#7CD1A9}\text{pronouns } \color{#D98CB8}\text{‎ৎ ݁˖ . ݁}$$
 
 $$\color{#D98CB8}\text{𓏲 ๋࣭  ࣪ ˖} \color{#F2DF80}\text{ESFP } \color{#DADFA0}\text{sp/sx } \color{#C2DCB8}\text{731 } \color{#AAD9C0}(\color{#92D5B5}\text{7w6-3w2-1w9}\color{#7CD1A9}\text{)} \color{#D98CB8}\text{₊˚⊹ᰔ}$$
 
