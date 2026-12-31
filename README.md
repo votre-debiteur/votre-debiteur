@@ -4,10 +4,6 @@
 
 ![profile views](https://hits.sh/github.com/votre-debiteur.svg?label=DEBTORS&extraCount=2&color=D98CB8&labelColor=DADFA0)
 
-<a href="https://www.imood.com/users/itrap_2245"><img src="https://moods.imood.com/display/uname-itrap_2245/fg-DADFA0/bg-D98CB8/imood.gif" alt="The current mood of itrap_2245 at www.imood.com" border="0"></a>
-
-
-
 <img align="center" alt="ichance" src="https://i.postimg.cc/GmpKzgLT/obraz-2026-12-31-155315099-tint-ed4a9b-50-luminosity.png">
 
 $$\color{#F2DF80}\text{Consigliere } \color{#C2DCB8}\text{ou } \color{#7CD1A9}\text{Medkit}$$
@@ -21,7 +17,7 @@ $$\color{#F2DF80}\text{ESFP } \color{#DADFA0}\text{sp/sx } \color{#C2DCB8}\text{
 
 <div align="center">
 <details>
-<summary>   $$\color{#FFFFFF}titles$$</summary>
+<summary>   $$\color{#D98CB8&}titles$$</summary>
   
 <a href="https://github.com/style-town">style-town</a> <a href="https://github.com/casinotown">casinotown</a> <a href="https://github.com/pt-fashion">pt-fashion</a> <a href="https://github.com/pt-nominations">pt-nominations</a> <a href="https://github.com/ponychievements">ponychievements</a> <a href="https://github.com/ponytown-nominations">ponytown-nominations</a> <a href="https://github.com/pt-loveforfictional">pt-loveforfictional</a> <a href="https://github.com/kaotown">kaotown</a> <a href="https://github.com/pt-of-awesomeness">pt-of-awesomeness</a> <a href="https://github.com/pt-of-forsaken">pt-of-forsaken</a> <a href="https://github.com/forsakentown">forsakentown</a> <a href="https://github.com/daggerstruckmage">daggerstruckmage</a> <a href="https://github.com/pt-walk-of-fame">pt-walk-of-fame</a> <a href="https://github.com/pt-hall-of-media">pt-hall-of-media</a> <a href="https://github.com/choco-town">choco-town</a> <a href="https://github.com/ship-town">ship-town</a> <a href="https://github.com/pt-everypony">pt-everypony</a> <a href="https://github.com/Knox-Event">Knox-Event</a> <a href="https://github.com/piddlesjet">piddlesjet</a> <a href="https://github.com/THE-TEMPIST">THE-TEMPIST</a> <a href="https://github.com/pts-r0ttingeyes">pts-r0ttingeyes</a>
 
@@ -29,4 +25,7 @@ $$\color{#F2DF80}\text{ESFP } \color{#DADFA0}\text{sp/sx } \color{#C2DCB8}\text{
 </div>
 
 <div align="center">
+
+<a href="https://www.imood.com/users/itrap_2245"><img src="https://moods.imood.com/display/uname-itrap_2245/fg-F2DF80/bg-7CD1A9/imood.gif" alt="The current mood of itrap_2245 at www.imood.com" border="0"></a>
+
   <img align="center" alt="ichance" src="https://i.postimg.cc/05TrVz9r/obraz-2026-12-31-160107384-tint-ed4a9b-50-luminosity.webp">
