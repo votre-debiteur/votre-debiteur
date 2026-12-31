@@ -4,7 +4,7 @@
 
 ![profile views](https://hits.sh/github.com/votre-debiteur.svg?label=DEBTORS&extraCount=2&color=D98CB8&labelColor=DADFA0)
 
-<a href="https://www.imood.com/users/itrap_2245"><img src="https://moods.imood.com/display/uname-itrap_2245/fg-FFFFFF/bg-000000/imood.gif" alt="The current mood of itrap_2245 at www.imood.com" border="0"></a>
+<a href="https://www.imood.com/users/itrap_2245"><img src="https://moods.imood.com/display/uname-itrap_2245/fg-DADFA0/bg-D98CB8/imood.gif" alt="The current mood of itrap_2245 at www.imood.com" border="0"></a>
 
 
 
