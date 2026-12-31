@@ -2,7 +2,7 @@
 
 <img align="center" alt="ichance" src="https://i.postimg.cc/05TrVz9r/obraz-2026-12-31-160107384-tint-ed4a9b-50-luminosity.webp">
 
-![profile views](https://hits.sh/github.com/votre-debiteur.svg?label=DEBTORS&extraCount=2&color=D98CB8&labelColor=7CD1A9)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Starbim&duration=2000&pause=400&color=7CD1A9&center=true&width=550&height=60&lines=Oh+my+God!!;Every+day%2C+I+worry+'bout+my+GPA+!!%3F!%3F;Every+day%2C+I+worry+'bout+getting+PAID+%3F%3F!%3F!%3F!;Tell+me%2C+does+it+really+even+MATTER+%3F!%3F!;Tell+me%2C+do+I+really+even+matter+!!!%3F%3F;If+I+got+to+leave+it+all+departed%2C;And+just+forget+all+the+things+I+knew...;Will+I+be+right+back+where+I+started%3F;Could+I+get+unstuck+like+YOU+%3F!%3F!%3F!)](https://git.io/typing-svg)
 
 <img align="center" alt="ichance" src="https://i.postimg.cc/GmpKzgLT/obraz-2026-12-31-155315099-tint-ed4a9b-50-luminosity.png">
 
@@ -25,6 +25,8 @@ $$\color{#D98CB8}\text{𓏲 ๋࣭  ࣪ ˖ } \color{#F2DF80}\text{ESFP } \color
 </div>
 
 <div align="center">
+
+![profile views](https://hits.sh/github.com/votre-debiteur.svg?label=DEBTORS&extraCount=2&color=D98CB8&labelColor=7CD1A9)
 
 <a href="https://www.imood.com/users/itrap_2245"><img src="https://moods.imood.com/display/uname-itrap_2245/fg-F2DF80/bg-7CD1A9/imood.gif" alt="The current mood of itrap_2245 at www.imood.com" border="0"></a>
 
