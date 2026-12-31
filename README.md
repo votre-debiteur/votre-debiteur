@@ -4,9 +4,9 @@
 
 <div align="center">
 <details>
-<summary>$$\color{#7CD1A9}\text{HAPPY } \color{#D98CB8}\text{NEW } \color{#7CD1A9}\text{YEAR!!}$$</summary>
-  
-THANK YOU ALL HERE FOR BEING WITH ME!! I'm really glad I could spend so much time with everyone and that you all are still here with me!! Thank you Floyz, Caleb, Michael / Michelle, Lliam, Jack and Avs for being here with me!! I really appreciate all you guys' help, love and patience you all showed me!! Again, thank you all, mostly Floyz (he's been here with me for over a year now!! <3), and I wish EVERYONE a happy new year!! ;3c
+<summary>$$\color{#7CD1A9}\text{HAPPY } \color{#C2DCB8}\text{NEW } \color{#F2DF80}\text{YEAR!!}$$</summary>
+
+THANK YOU ALL FOR BEING HERE WITH ME!! I'm really glad I got to spend so much time with everyone and that you're all still here!! Thank you Floyz, Caleb, Michael / Michelle, Lliam, Jack, and Avs for sticking with me!! I really appreciate all the help, love, and patience you guys have shown me!! Again, thank you all—especially Floyz (he's been here with me for over a year now!! <3)—and I wish EVERYONE a Happy New Year!! ;3c
 
 </details>
 </div>
@@ -19,7 +19,7 @@ THANK YOU ALL HERE FOR BEING WITH ME!! I'm really glad I could spend so much tim
 
 $$\color{#D98CB8}\text{˚.⋆꒰১ } \color{#F2DF80}\text{Consigliere } \color{#C2DCB8}\text{ou } \color{#7CD1A9}\text{Medkit } \color{#D98CB8}\text{໒꒱⋆.˚}$$
 
-$$\color{#D98CB8}\text{‎ . ݁⋆ ۶ } \color{#F2DF80}\text{Any } \color{#7CD1A9}\text{pronouns } \color{#D98CB8}\text{‎ৎ ݁˖ . ݁}$$
+$$\color{#D98CB8}\text{‎ . ݁⋆ ۶ } \color{#7CD1A9}\text{Any } \color{#F2DF80}\text{pronouns } \color{#D98CB8}\text{‎ৎ ݁˖ . ݁}$$
 
 $$\color{#D98CB8}\text{𓏲 ๋࣭  ࣪ ˖ } \color{#F2DF80}\text{ESFP } \color{#DADFA0}\text{sp/sx } \color{#C2DCB8}\text{731 } \color{#AAD9C0}(\color{#92D5B5}\text{7w6-3w2-1w9}\color{#7CD1A9}\text{) } \color{#D98CB8}\text{ˎˊ˗}$$
 
